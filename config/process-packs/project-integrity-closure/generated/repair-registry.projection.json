@@ -1,0 +1,62 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:965b0dbee9838cf2f2813ac79f82d299d8e0d4fc6e363fa7a93334cf607b310a",
+      "effects": [
+        "read"
+      ],
+      "id": "CONCEPTUAL_GEOMETRY_ASSUMPTION",
+      "name": "CONCEPTUAL_GEOMETRY_ASSUMPTION",
+      "source_id": "REPAIR_FINDINGS",
+      "source_kind": "poa-process",
+      "source_path": "config/process-packs/project-integrity-closure/registry.v2.json",
+      "uri": "poa-process://CONCEPTUAL_GEOMETRY_ASSUMPTION"
+    },
+    {
+      "content_sha256": "sha256:965b0dbee9838cf2f2813ac79f82d299d8e0d4fc6e363fa7a93334cf607b310a",
+      "effects": [
+        "read"
+      ],
+      "id": "DEVELOPMENT_EVIDENCE_NOT_ACCEPTED",
+      "name": "DEVELOPMENT_EVIDENCE_NOT_ACCEPTED",
+      "source_id": "REPAIR_FINDINGS",
+      "source_kind": "poa-process",
+      "source_path": "config/process-packs/project-integrity-closure/registry.v2.json",
+      "uri": "poa-process://DEVELOPMENT_EVIDENCE_NOT_ACCEPTED"
+    },
+    {
+      "content_sha256": "sha256:965b0dbee9838cf2f2813ac79f82d299d8e0d4fc6e363fa7a93334cf607b310a",
+      "effects": [
+        "read"
+      ],
+      "id": "GEOMETRY_REFERENCE_EXTENT_DRIFT",
+      "name": "GEOMETRY_REFERENCE_EXTENT_DRIFT",
+      "source_id": "REPAIR_FINDINGS",
+      "source_kind": "poa-process",
+      "source_path": "config/process-packs/project-integrity-closure/registry.v2.json",
+      "uri": "poa-process://GEOMETRY_REFERENCE_EXTENT_DRIFT"
+    },
+    {
+      "content_sha256": "sha256:965b0dbee9838cf2f2813ac79f82d299d8e0d4fc6e363fa7a93334cf607b310a",
+      "effects": [
+        "read"
+      ],
+      "id": "GEOMETRY_VALIDATION_INCOMPLETE",
+      "name": "GEOMETRY_VALIDATION_INCOMPLETE",
+      "source_id": "REPAIR_FINDINGS",
+      "source_kind": "poa-process",
+      "source_path": "config/process-packs/project-integrity-closure/registry.v2.json",
+      "uri": "poa-process://GEOMETRY_VALIDATION_INCOMPLETE"
+    }
+  ],
+  "entry_count": 4,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "REPAIR_REGISTRY_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "config/process-packs/project-integrity-closure/repair-registry.registry.policy",
+  "spec_sha256": "sha256:762e210aab39a08acf1bfe2bebe9d5186831bb9f92882f38b57948913abc4c44",
+  "target_schema": "wellmanifest.poa/registry/v1",
+  "ttl": null
+}

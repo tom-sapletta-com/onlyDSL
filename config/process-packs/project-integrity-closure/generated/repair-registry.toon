@@ -1,0 +1,6 @@
+# wellmanifest.registry/toon@1 projection=REPAIR_REGISTRY_V1 schema=wellmanifest.poa/registry/v1
+entries[4]{id,uri,source_kind,effects}:
+  CONCEPTUAL_GEOMETRY_ASSUMPTION,poa-process://CONCEPTUAL_GEOMETRY_ASSUMPTION,poa-process,read
+  DEVELOPMENT_EVIDENCE_NOT_ACCEPTED,poa-process://DEVELOPMENT_EVIDENCE_NOT_ACCEPTED,poa-process,read
+  GEOMETRY_REFERENCE_EXTENT_DRIFT,poa-process://GEOMETRY_REFERENCE_EXTENT_DRIFT,poa-process,read
+  GEOMETRY_VALIDATION_INCOMPLETE,poa-process://GEOMETRY_VALIDATION_INCOMPLETE,poa-process,read
