@@ -1,0 +1,31 @@
+DOCUMENT ONLYDSL_PROJECT_INTEGRITY_REPAIR_REGISTRY
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Declarative Policy DSL v1.1 registry rules for onlyDSL project-integrity repair registry"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE REPAIR_FINDINGS
+  KIND = "poa-process"
+  ADAPTER = "json-entries@v1"
+  COLLECTION_KEY = "findings"
+  ROOTS = ["config/process-packs/project-integrity-closure/registry.v2.json"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION REPAIR_REGISTRY_V1
+  SCHEMA = "wellmanifest.poa/registry/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "config/process-packs/project-integrity-closure/generated/repair-registry.projection.json"
+  ALSO_EMIT = ["toon@1"]
+  SORT_BY = ["id"]
+END
+
+RULE REG-SEC-001 TYPE FORBIDDEN
+WHEN ENTRY.HAS_SECRET_LITERAL = TRUE OR ENTRY.IS_SYMLINK = TRUE
+FORBID INCLUDE
+
+RULE REG-REPAIR-001 TYPE REQUIRED
+WHEN ENTRY.ID != ""
+DO INCLUDE TARGET = REPAIR_REGISTRY_V1
